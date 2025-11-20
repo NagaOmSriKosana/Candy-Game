@@ -1,0 +1,306 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  background: #356aff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------------------------------------- */
+/* ROW 1 — LOGO + SIGNIN + SUBSCRIBE         */
+/* ---------------------------------------- */
+.header-row1 {
+  background: #2e6bff;
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.main-logo {
+  height: 60px;
+  width: auto;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.auth-btn {
+  background: #007aff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ---------------------------------------- */
+/* ROW 2 — NAV BUTTONS                       */
+/* ---------------------------------------- */
+.header-row2 {
+  background: #262577;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.blue { background: #00a6ff; }
+.orange { background: #ff6b34; }
+.green { background: #009f78; }
+.purple { background: #8a70ff; }
+.red { background: #cf495f; }
+
+/* ---------------------------------------- */
+/* ROW 3 — GRADE BUTTONS                     */
+/* ---------------------------------------- */
+.header-row3 {
+  background: white;
+  padding: 20px 10px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.grade {
+  padding: 12px 26px;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.k{background:#9e4ad2;}
+.g1{background:#c38d25;}
+.g2{background:#0595ff;}
+.g3{background:#d94d5c;}
+.g4{background:#008f82;}
+.g5{background:#f55a36;}
+.g6{background:#7460ff;}
+
+.ad-line {
+  text-align: center;
+  font-size: 16px;
+  margin-top: 10px;
+}
+.ad-free { color: #b10e73; font-weight: 700; }
+
+/* TITLE */
+.title-box {
+  margin: 12px 0;
+  display: flex;
+  justify-content: center;
+}
+.title-banner {
+  width: 92%;
+  max-width: 900px;
+}
+
+/* GAME BOX */
+.game-section { display: flex; justify-content: center; }
+.game-box {
+  background: #1a1f78;
+  padding: 35px;
+  border-radius: 12px;
+}
+.play-btn {
+  background: #10b355;
+  padding: 15px 35px;
+  color: white;
+  font-size: 20px;
+  border-radius: 8px;
+  font-weight: 800;
+  border: none;
+  cursor: pointer;
+}
+
+/* TEACHER GUIDE */
+.teacher-guide {
+  text-align: center;
+  margin-top: 14px;
+  color: #900d8e;
+  font-weight: 700;
+}
+
+/* INSTRUCTIONS */
+.instructions {
+  background: white;
+  width: 88%;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #dbe2ff;
+}
+
+.reflect-block { text-align: center; }
+.reflect-img { width: 240px; }
+.download { font-weight: 700; color: #b02d82; margin-top: 8px; }
+
+/* MORE GAMES */
+.more-title {
+  background: #262577;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-weight: 700;
+}
+.thumb-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.thumb-row img {
+  width: 130px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* FOOTER */
+.footer {
+  background: white;
+  margin-top: 20px;
+}
+
+.footer-banner {
+  width: 300px;
+  display: block;
+  margin: 20px auto;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom {
+  border-top: 4px solid #252577;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.kidsafe-img {
+  width: 130px;
+}
+
+.footer-links {
+  margin-top: 10px;
+  color: #333;
+}
+
+/* ============================================================= */
+/*                      RESPONSIVE MEDIA QUERIES                 */
+/* ============================================================= */
+
+/* Tablets — 768px */
+@media (max-width: 768px) {
+
+  .main-logo {
+    height: 48px;
+  }
+
+  .nav-btn {
+    font-size: 16px;
+    padding: 10px 16px;
+  }
+
+  .grade {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .game-box {
+    padding: 28px;
+  }
+
+  .play-btn {
+    font-size: 18px;
+    padding: 12px 28px;
+  }
+}
+
+/* Phones — 480px */
+@media (max-width: 480px) {
+
+  /* Row 1 collapses vertically */
+  .header-row1 {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .auth-buttons {
+    justify-content: center;
+  }
+
+  .nav-btn {
+    font-size: 15px;
+    padding: 10px 14px;
+    width: 45%;
+    text-align: center;
+  }
+
+  .header-row2 {
+    gap: 10px;
+  }
+
+  .grade {
+    width: 45%;
+    padding: 12px 0;
+    font-size: 16px;
+  }
+
+  .play-btn {
+    width: 100%;
+  }
+
+  .thumb-row img {
+    width: 42%;
+    height: 70px;
+  }
+
+  .instructions {
+    width: 92%;
+  }
+
+  .footer-grid {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Very Small Phones — 360px */
+@media (max-width: 360px) {
+
+  .nav-btn {
+    width: 100%;
+  }
+
+  .grade {
+    width: 100%;
+  }
+
+  .thumb-row img {
+    width: 100%;
+  }
+
+}
